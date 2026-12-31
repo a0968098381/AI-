@@ -66,7 +66,7 @@ def rewrite_text(original_text: str, tone: str, ai_function):
         return "AI 回覆格式不正確，請再試一次。", "", []
 
     rewritten_count = count_characters(rewritten_text)
-    message = f"改寫完成，共 {rewritten_count} 字。"
+    message = f"改寫完成，共 {rewritten_count} 字。謝謝你的回饋！"
     if rewritten_count > original_count * 1.5:
         message += "改寫後比原文長很多，請確認內容。"
 

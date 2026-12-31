@@ -21,6 +21,13 @@ def run_rewrite(original_text, tone):
 with gr.Blocks(title="AI 自傳修飾小幫手") as demo:
     gr.Markdown("# AI 自傳修飾小幫手")
     gr.Markdown("請貼上 50～800 字的自傳或申請動機，選擇語氣後按下「開始改寫」。")
+    gr.Markdown("""
+    ### 使用步驟
+    1. 輸入 50～800 字的自傳或申請動機。
+    2. 選擇正式或親切的語氣。
+    3. 按下「開始改寫」。
+    4. 查看 AI 改寫結果及修改建議。
+    """)
 
     original_input = gr.Textbox(
         label="自傳原文",

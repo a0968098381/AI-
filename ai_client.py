@@ -19,7 +19,7 @@ def rewrite_with_ai(original_text: str, tone: str) -> str:
     client = Groq(api_key=api_key)
     prompt = f"""請協助修飾以下自傳或申請動機。
 語氣：{tone}
-請改善語句通順度、清晰度與段落組織，但不要改變原意。
+請改善語句通順度、清晰度與段落組織，但不要改變原意，也不要捏造原文沒有的經歷。
 
 請嚴格依照以下格式回答：
 改寫：

@@ -26,7 +26,8 @@ jobs:
       - name: Syntax check
         run: python -m compileall -q .
 
-      - name: Run tests
+      -      - name: Run tests
         env:
           GROQ_API_KEY: test-key
-        run: pytest
+          PYTHONPATH: ${{ github.workspace }}
+        run: python -m pytest -v
